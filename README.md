@@ -2,9 +2,9 @@
 
 ## :coffee: Work
 
-**🔵🔴[EN]** Graduated as developer and specialist in Project Management and Knowledge Management. With a front-end background, I've been working as an Engineering Manager for the last +7 years. I'm interested in learning, teaching and doing cool stuff with code.
+**🔵🔴[EN]** I'm a software engineer with a soft spot for front-end and bringing ideas to life, from design to deployment. Here, I share projects, experiments, and what I'm learning, with a mix of tech and AI-assisted development. I also enjoy sharing knowledge and helping others grow in tech.
 
-**🟢🟡[PT-BR]** Dev de formação e especialista em Gestão de Projetos e Gestão do Conhecimento. Com um background front-end, venho atuando como Engineering Manager há +7 anos. Interessada em aprender, ensinar e criar coisas legais com código.
+**🟢🟡[PT-BR]** Sou engenheira de software com uma queda por front-end e por tirar ideias do papel, do design ao deploy. Por aqui, compartilho projetos, experimentos e aprendizados em diversas tecnologias e desenvolvimento assistido por IA. Também gosto de trocar conhecimento e ajudar outras pessoas a crescer na tecnologia.
 
 ## :world_map: Find me
 
